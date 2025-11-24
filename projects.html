@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Projets - Nell'Faa Groupe</title>
+    <meta name="description" content="Découvrez les réalisations et projets phares de Nell'Faa Groupe dans les secteurs du BTP, de l'immobilier et des services à Madagascar.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/projects.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">Nell'Faa <span>Groupe</span></a>
+            </div>
+            
+            <!-- Menu Toggle Button (Mobile) -->
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Nos Secteurs <i class="fas fa-chevron-down"></i><i class="fas fa-chevron-up" style="display: none;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="secteurs/btp.html">BTP</a></li>
+                            <li><a href="secteurs/transport.html">Transport</a></li>
+                            <li><a href="secteurs/immobilier.html">Immobilier</a></li>
+                            <li><a href="secteurs/communication.html">Communication</a></li>
+                            <li><a href="secteurs/security.html">Sécurité</a></li>
+                            <li><a href="secteurs/import-export.html">Import/Export</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="projects.html" class="active">Projets</a></li>
+                    <li><a href="contact.html" class="btn btn-primary">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="projects-hero">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1>Nos Réalisations</h1>
+                <p class="hero-description">Découvrez nos projets phares et nos réalisations exceptionnelles</p>
+                <a href="#nos-projets" class="btn btn-primary">Explorer nos projets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="projects-filter section-padding">
+        <div class="container">
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button class="filter-btn" data-filter="btp">BTP</button>
+                <button class="filter-btn" data-filter="immobilier">Immobilier</button>
+                <button class="filter-btn" data-filter="transport">Transport</button>
+                <button class="filter-btn" data-filter="autres">Autres</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-grid section-padding bg-light" id="nos-projets">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Nos réalisations</span>
+                <h2>Nos Projets Récents</h2>
+                <div class="section-divider"></div>
+                <p class="section-intro">Découvrez une sélection de nos projets les plus marquants à travers nos différents secteurs d'activité</p>
+            </div>
+
+            <div class="projects-container">
+                <!-- Projet de test -->
+                <div class="project-card" data-category="btp" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&auto=format&fit=crop&q=60" alt="Projet de construction de pont">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Pont d'Andranomena</h3>
+                                <p>BTP - Infrastructure</p>
+                                <a href="#" class="project-link">Voir le projet <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-description">
+                        <h4>Construction d'un pont à haubans moderne</h4>
+                        <p>Un projet d'envergure nationale reliant deux rives stratégiques pour le développement économique de la région.</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Antananarivo</span>
+                            <span><i class="fas fa-calendar-alt"></i> 2023-2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="#" class="btn btn-outline">Voir plus de projets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showcase -->
+    <section class="project-showcase section-padding">
+        <div class="container">
+            <div class="showcase-grid">
+                <div class="showcase-content" data-aos="fade-right">
+                    <span class="section-subtitle">Projet Phare</span>
+                    <h2>Tour d'Affaires - Antananarivo</h2>
+                    <div class="section-divider left"></div>
+                    <p>La Tour d'Affaires d'Antananarivo est un projet emblématique qui redéfinit le paysage urbain de la capitale malgache. Ce gratte-ciel de 25 étages combine design moderne et technologies de construction durables.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Date de réalisation</h4>
+                                <p>2022 - 2024</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Localisation</h4>
+                                <p>Antananarivo, Madagascar</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-tag"></i>
+                            <div>
+                                <h4>Catégorie</h4>
+                                <p>BTP & Immobilier</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn btn-primary">En savoir plus</a>
+                </div>
+                <div class="showcase-image" data-aos="fade-left">
+                    <div class="image-slider">
+                        <div><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tour d'Affaires - Vue extérieure"></div>
+                        <div><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tour d'Affaires - Hall d'entrée"></div>
+                        <div><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tour d'Affaires - Espaces de travail"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Témoignages</span>
+                <h2>Ce que disent nos clients</h2>
+                <div class="section-divider"></div>
+                <p class="section-intro">Découvrez les retours de nos clients satisfaits par nos réalisations</p>
+            </div>
+            
+            <div class="testimonials-slider" data-aos="fade-up">
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"La qualité de construction de notre résidence dépasse toutes nos attentes. Un travail d'une grande précision et un respect des délais impressionnant."</p>
+                        <div class="client-info">
+                            <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Client">
+                            <div>
+                                <h4>Jean Dupont</h4>
+                                <span>Propriétaire, Résidence Les Hauts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"L'équipe de Nell'Faa Groupe a su comprendre nos besoins et les traduire en un espace de travail fonctionnel et esthétique. Un partenaire de confiance."</p>
+                        <div class="client-info">
+                            <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Client">
+                            <div>
+                                <h4>Sophie Martin</h4>
+                                <span>Directrice, Entreprise XYZ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"Un accompagnement personnalisé et professionnel de A à Z. Nous recommandons vivement Nell'Faa Groupe pour tous projets immobiliers d'envergure."</p>
+                        <div class="client-info">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Client">
+                            <div>
+                                <h4>Thomas Leroy</h4>
+                                <span>Gérant, Groupe ABC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Vous avez un projet en tête ?</h2>
+                <p>Notre équipe d'experts est à votre écoute pour concrétiser vos idées les plus ambitieuses.</p>
+                <a href="contact.html" class="btn btn-light">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Nell'Faa Groupe</h3>
+                    <p>Leader dans les secteurs du BTP, de l'immobilier et des services à Madagascar, nous nous engageons à l'excellence et à l'innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Nos Secteurs</h3>
+                    <ul>
+                        <li><a href="secteurs/btp.html">BTP</a></li>
+                        <li><a href="secteurs/transport.html">Transport</a></li>
+                        <li><a href="secteurs/immobilier.html">Immobilier</a></li>
+                        <li><a href="secteurs/communication.html">Communication</a></li>
+                        <li><a href="secteurs/security.html">Sécurité</a></li>
+                        <li><a href="secteurs/import-export.html">Import/Export</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contactez-nous</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Lot II K 78 Ter A, Antananarivo 101, Madagascar</li>
+                        <li><i class="fas fa-phone"></i> +261 34 05 123 45</li>
+                        <li><i class="fas fa-envelope"></i> contact@nellfaa-group.mg</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nell'Faa Groupe. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Conditions d'utilisation</a>
+                    <a href="#">Mentions légales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/back-to-top.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Project Filter
+        $(document).ready(function(){
+            $('.filter-btn').on('click', function(){
+                const value = $(this).attr('data-filter');
+                if(value === 'all'){
+                    $('.project-card').show('1000');
+                } else {
+                    $('.project-card').not('.'+value).hide('1000');
+                    $('.project-card').filter('.'+value).show('1000');
+                }
+                
+                // Update active button
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+            });
+
+            // Initialize Slick Slider for Project Showcase
+            $('.image-slider').slick({
+                dots: true,
+                infinite: true,
+                speed: 500,
+                fade: true,
+                cssEase: 'linear',
+                autoplay: true,
+                autoplaySpeed: 3000
+            });
+
+            // Initialize Testimonials Slider
+            $('.testimonials-slider').slick({
+                dots: true,
+                infinite: true,
+                speed: 500,
+                slidesToShow: 1,
+                centerMode: true,
+                variableWidth: true,
+                autoplay: true,
+                autoplaySpeed: 5000,
+                responsive: [
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            centerMode: false,
+                            variableWidth: false
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+</body>
+</html>

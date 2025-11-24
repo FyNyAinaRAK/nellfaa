@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immobilier - Nell'Faa Groupe</title>
+    <meta name="description" content="Nell'Faa Groupe - Secteur Immobilier : Solutions immobilières innovantes et personnalisées à Madagascar.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&family=SF+Pro+Text:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/apple-style.css">
+    <link rel="stylesheet" href="../css/immobilier.css">
+    
+    <!-- Preload Critical Images -->
+    <link rel="preload" href="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" as="image">
+    <link rel="stylesheet" href="../css/secteur.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="../index.html">Nell'Faa <span>Groupe</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle active">Nos Secteurs <i class="fas fa-chevron-down"></i><i class="fas fa-chevron-up" style="display: none;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="btp.html">BTP</a></li>
+                            <li><a href="transport.html">Transport</a></li>
+                            <li><a href="immobilier.html" class="active">Immobilier</a></li>
+                            <li><a href="communication.html">Communication</a></li>
+                            <li><a href="security.html">Sécurité</a></li>
+                            <li><a href="import-export.html">Import/Export</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../about.html">À propos</a></li>
+                    <li><a href="../projects.html">Projets</a></li>
+                    <li><a href="../contact.html" class="btn btn-primary">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="immobilier-hero" data-aos="fade">
+        <div class="hero-content" data-aos="fade-up" data-aos-delay="300">
+            <h1 class="hero-title">Immobilier d'Exception</h1>
+            <p class="hero-subtitle">Des solutions immobilières sur mesure pour concrétiser vos projets</p>
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">Découvrir nos projets <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-outline">Nous contacter <i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Défiler pour en savoir plus</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="immobilier-intro" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Votre partenaire immobilier de confiance</h2>
+                <p class="section-subtitle">Une approche sur mesure pour chaque projet immobilier</p>
+            </div>
+            
+            <div class="intro-grid">
+                <div class="intro-text" data-aos="fade-right">
+                    <p class="lead">Nell'Faa Groupe vous accompagne dans tous vos projets immobiliers, de la conception à la réalisation, en passant par la gestion et la promotion de vos biens.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-home"></i>
+                            <h4>Résidentiel</h4>
+                            <p>Maisons, appartements et villas d'exception</p>
+                        </div>
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-building"></i>
+                            <h4>Professionnel</h4>
+                            <p>Bureaux et locaux commerciaux</p>
+                        </div>
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-warehouse"></i>
+                            <h4>Industriel</h4>
+                            <p>Entrepôts et zones industrielles</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="intro-image" data-aos="fade-left">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Immobilier d'exception">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="immobilier-services" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Nos Services</span>
+                <h2 class="section-title">Une gamme complète de services immobiliers</h2>
+                <p class="section-subtitle">Des solutions adaptées à tous vos besoins immobiliers</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Vente Immobilière</h3>
+                    <p>Découvrez notre sélection de biens d'exception, soigneusement sélectionnés pour leur qualité et leur emplacement privilégié.</p>
+                    <a href="#" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Location & Gestion</h3>
+                    <p>Confiez-nous la gestion de votre patrimoine immobilier et profitez d'un service personnalisé et professionnel.</p>
+                    <a href="#" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Promotion Immobilière</h3>
+                    <p>De la conception à la livraison, nous réalisons des projets immobiliers innovants et durables.</p>
+                    <a href="#" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3>Étude de Marché</h3>
+                    <p>Notre expertise en analyse de marché vous permet de prendre les meilleures décisions d'investissement.</p>
+                    <a href="#" class="service-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="immobilier-projects" id="projets" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Nos Réalisations</span>
+                <h2 class="section-title">Découvrez nos projets immobiliers</h2>
+                <p class="section-subtitle">Des réalisations qui reflètent notre engagement envers l'excellence</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Résidence Les Hauts d'Antananarivo">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Résidence Les Hauts d'Antananarivo</h3>
+                                <p>Un cadre de vie exceptionnel en plein cœur de la capitale</p>
+                                <a href="#" class="btn btn-outline">Voir le projet</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Business Center Ivandry">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Business Center Ivandry</h3>
+                                <p>Espace de travail moderne et fonctionnel pour les entreprises</p>
+                                <a href="#" class="btn btn-outline">Voir le projet</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1053&q=80" alt="Villas de la Baie">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Villas de la Baie</h3>
+                                <p>Vue imprenable sur l'océan Indien</p>
+                                <a href="#" class="btn btn-outline">Voir le projet</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="../projects.html" class="btn btn-primary">Voir tous nos projets <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="immobilier-cta" id="contact" data-aos="fade">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>Prêt à concrétiser votre projet immobilier ?</h2>
+                <p>Notre équipe d'experts est à votre écoute pour vous accompagner dans toutes vos démarches.</p>
+                <div class="cta-buttons">
+                    <a href="../contact.html" class="btn btn-light">Nous contacter <i class="fas fa-envelope"></i></a>
+                    <a href="tel:+261341234567" class="btn btn-outline-light">
+                        <i class="fas fa-phone-alt"></i> +261 34 12 345 67
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Nell'Faa Groupe</h3>
+                    <p>Votre partenaire de confiance pour des solutions immobilières innovantes et durables à Madagascar.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="../about.html">À propos</a></li>
+                        <li><a href="../projects.html">Projets</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Nos Services</h4>
+                    <ul>
+                        <li><a href="#">Vente Immobilière</a></li>
+                        <li><a href="#">Location & Gestion</a></li>
+                        <li><a href="#">Promotion Immobilière</a></li>
+                        <li><a href="#">Étude de Marché</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contactez-nous</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Lot II M 85 Bis Antsakaviro, Antananarivo 101, Madagascar</li>
+                        <li><i class="fas fa-phone-alt"></i> +261 34 12 345 67</li>
+                        <li><i class="fas fa-envelope"></i> contact@nellfaagroupe.mg</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Nell'Faa Groupe. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Conditions d'utilisation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
+        
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Back to top button
+        const backToTopButton = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+                <div class="secteur-description">
+                    <h2>Expertise Immobilière</h2>
+                    <p>Notre secteur Immobilier vous accompagne dans tous vos projets immobiliers à Madagascar. Que vous soyez particulier ou professionnel, nous mettons à votre disposition notre expertise pour concrétiser vos projets d'acquisition, de vente ou de gestion immobilière.</p>
+                    <p>Notre approche personnalisée et notre connaissance approfondie du marché local nous permettent de vous proposer des solutions adaptées à vos besoins spécifiques.</p>
+                </div>
+            </div>
+
+            <div class="services-secteur">
+                <h2>Nos Services Immobiliers</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Vente Immobilière</h3>
+                        <p>Accompagnement personnalisé pour la vente de votre bien immobilier au meilleur prix.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Gestion locative complète pour propriétaires et recherche de biens pour locataires.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-search-dollar"></i>
+                        </div>
+                        <h3>Investissement</h3>
+                        <p>Conseils en investissement immobilier et gestion de portefeuille.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h3>Conseil Juridique</h3>
+                        <p>Accompagnement juridique pour toutes les étapes de votre transaction immobilière.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="why-choose">
+                <h2>Pourquoi nous choisir ?</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-medal"></i>
+                        <h3>Expertise Locale</h3>
+                        <p>Une connaissance approfondie du marché immobilier malgache.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Accompagnement</h3>
+                        <p>Un suivi personnalisé à chaque étape de votre projet.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Sécurité</h3>
+                        <p>Des transactions sécurisées et transparentes.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Rentabilité</h3>
+                        <p>Des conseils avisés pour optimiser votre investissement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Un projet immobilier ?</h2>
+                <p>Notre équipe d'experts est à votre écoute pour concrétiser votre projet immobilier. Contactez-nous dès maintenant pour une consultation gratuite.</p>
+                <a href="../contact.html" class="btn btn-light">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Nell'Faa Groupe</h3>
+                    <p>Votre partenaire de confiance pour tous vos projets immobiliers à Madagascar.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="#">Nos Secteurs</a></li>
+                        <li><a href="../about.html">À propos</a></li>
+                        <li><a href="../projects.html">Projets</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contactez-nous</h3>
+                    <p><i class="fas fa-phone"></i> +261 32 708 70 05</p>
+                    <p><i class="fas fa-phone"></i> +261 34 021 44 18</p>
+                    <p><i class="fas fa-envelope"></i> destinydemajunga642@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Villa Nell'Faa 0105AB0080, Secteur 06 Mangarivotra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Nell'Faa Groupe. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Mentions légales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

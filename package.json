@@ -1,0 +1,35 @@
+{
+  "name": "nellfaa-groupe-website",
+  "version": "1.0.0",
+  "description": "Site web officiel de Nell'Faa Groupe - Entreprise leader à Madagascar",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "build": "echo 'Site statique - Aucune build nécessaire'",
+    "deploy:surge": "surge . --domain nellfaa-groupe.surge.sh",
+    "deploy:netlify": "netlify deploy --prod --dir=.",
+    "test": "echo 'Tests à implémenter'"
+  },
+  "keywords": [
+    "nellfaa",
+    "groupe",
+    "btp",
+    "construction",
+    "madagascar",
+    "immobilier",
+    "transport",
+    "sécurité"
+  ],
+  "author": "Nell'Faa Groupe",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "netlify-cli": "^17.0.0",
+    "surge": "^0.23.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/votre-username/nellfaa-groupe.git"
+  },
+  "homepage": "https://nellfaagroupe.com"
+}
