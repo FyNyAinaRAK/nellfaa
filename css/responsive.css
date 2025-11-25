@@ -179,13 +179,6 @@
         justify-content: center;
     }
     
-    .back-to-top {
-        width: 40px;
-        height: 40px;
-        font-size: 16px;
-        bottom: 20px;
-        right: 20px;
-    }
 }
 
 /* Very Small Devices (Small phones, 320px to 575px) */
@@ -241,7 +234,6 @@
 @media print {
     .header,
     .footer,
-    .back-to-top,
     .menu-toggle {
         display: none !important;
     }
