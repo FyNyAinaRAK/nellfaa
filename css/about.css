@@ -183,7 +183,7 @@ img {
 
 /* Hero Section */
 .about-hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
                 url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
     color: white;
     padding: 200px 0 150px;
@@ -684,54 +684,22 @@ img {
     flex-wrap: wrap;
 }
 
-/* Back to Top Button */
-.back-to-top {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 50px;
-    height: 50px;
-    background: var(--secondary-color);
-    color: #fff;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    opacity: 0;
-    visibility: hidden;
-    transition: var(--transition);
-    z-index: 999;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-}
-
-.back-to-top.show {
-    opacity: 1;
-    visibility: visible;
-}
-
-.back-to-top:hover {
-    background: var(--primary-color);
-    color: #fff;
-    transform: translateY(-5px);
-}
-
 /* Responsive Styles */
 @media (max-width: 1199px) {
     .mission-grid {
         grid-template-columns: 1fr;
         gap: 40px;
     }
-    
+
     .mission-content {
         padding-right: 0;
     }
-    
+
     .mission-image {
         max-width: 80%;
         margin: 0 auto;
     }
-    
+
     .values-grid {
         grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     }
@@ -741,38 +709,38 @@ img {
     .section-header h2 {
         font-size: 36px;
     }
-    
+
     .about-hero h1 {
         font-size: 42px;
     }
-    
+
     .timeline::before {
         left: 40px;
     }
-    
+
     .timeline-item {
         width: 100%;
         padding-left: 90px;
         padding-right: 0;
         text-align: left;
     }
-    
+
     .timeline-item:nth-child(odd) {
         left: 0;
         padding-right: 0;
         padding-left: 90px;
         text-align: left;
     }
-    
+
     .timeline-item:nth-child(even) {
         left: 0;
         padding-left: 90px;
     }
-    
+
     .timeline-item::before {
         left: 30px !important;
     }
-    
+
     .mission-image {
         max-width: 100%;
     }
@@ -782,45 +750,45 @@ img {
     .section-padding {
         padding: 70px 0;
     }
-    
+
     .section-header h2 {
         font-size: 32px;
     }
-    
+
     .about-hero {
         padding: 150px 0 100px;
     }
-    
+
     .about-hero h1 {
         font-size: 36px;
     }
-    
+
     .about-hero .hero-description {
         font-size: 18px;
     }
-    
+
     .mission-stats {
         grid-template-columns: 1fr;
         gap: 15px;
     }
-    
+
     .timeline-item {
         padding-left: 70px;
     }
-    
+
     .timeline-item:nth-child(odd) {
         padding-left: 70px;
     }
-    
+
     .testimonial-content p {
         font-size: 16px;
     }
-    
+
     .cta-buttons {
         flex-direction: column;
         align-items: center;
     }
-    
+
     .cta-buttons .btn {
         width: 100%;
         max-width: 250px;
@@ -832,33 +800,25 @@ img {
     .section-header h2 {
         font-size: 28px;
     }
-    
+
     .about-hero h1 {
         font-size: 30px;
     }
-    
+
     .timeline-item {
         padding-left: 60px;
     }
-    
+
     .timeline-item:nth-child(odd) {
         padding-left: 60px;
     }
-    
+
     .timeline-item::before {
         left: 20px !important;
     }
-    
+
     .testimonial-item {
         padding: 30px 20px;
-    }
-    
-    .back-to-top {
-        width: 40px;
-        height: 40px;
-        font-size: 16px;
-        bottom: 20px;
-        right: 20px;
     }
 }
 
